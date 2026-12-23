@@ -5,7 +5,7 @@ useful for flagging anomalous pixels and as a first step towards estimating
 air temperature from LST This project. 
 This model matches ECOSTRESS overpasses to ~[N] Australian weather stations and trains
 a small neural network to predict the LST minus air temperature difference
-from solar time and ............. <other features I can test>.
+from solar time, emissivity and season.
 
 LST is a skin temperature, while stations measure air temperature at 2 m,
 so the two are not expected to agree. The aim is to understand where and
