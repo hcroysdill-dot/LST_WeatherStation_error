@@ -1,8 +1,9 @@
 # Satellite land-surface temperature vs. air temperature across Australia
 
-How well does ECOSTRESS land-surface temperature (LST, 70 m) represent
-near-surface air temperature, and when do the two diverge? This project
-matches ECOSTRESS overpasses to ~[N] Australian weather stations and trains
+This is a model of the expected LST − air temperature difference, 
+useful for flagging anomalous pixels and as a first step towards estimating 
+air temperature from LST This project. 
+This model matches ECOSTRESS overpasses to ~[N] Australian weather stations and trains
 a small neural network to predict the LST minus air temperature difference
 from solar time and ............. <other features I can test>.
 
