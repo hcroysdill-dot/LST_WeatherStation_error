@@ -1,9 +1,0 @@
-import sys
-from pathlib import Path
-
-if "google.colab" in sys.modules:
-    from google.colab import drive
-    drive.mount("/content/drive")
-    BASE = Path("/content/drive/MyDrive/LST_ML")
-else:
-    BASE = Path("../data")
